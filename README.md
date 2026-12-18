@@ -47,9 +47,9 @@ The **OCR receipt scanning & expense management market** is estimated at **$8–
 
 ---
 
-## 🔓 Open-Source GitHub Projects — Ranked by Stars ⭐
+## 🔓 Open-Source GitHub Projects — Ranked by GitHub_Stars ⭐
 
-| Project | ⭐ Stars | Description | License | Best For |
+| Project | ⭐ GitHub_Stars | Description | License | Best For |
 |---------|--------|-------------|---------|----------|
 | **[TaxHacker](https://github.com/vas3k/TaxHacker)** | [![Stars](https://img.shields.io/github/stars/vas3k/TaxHacker?style=social)](https://github.com/vas3k/TaxHacker/stargazers) | Self-hosted AI accounting for freelancers/SMBs — upload receipts/invoices/PDFs, AI extracts line items, taxes, merchants; custom AI prompts; multi-project; supports OpenAI, Gemini, Mistral, local LLMs (Ollama, LM Studio, vLLM, LocalAI) | MIT | Freelancers wanting AI-powered extraction with self-hosted accounting & custom prompts |
 | **[invoice2data](https://github.com/invoice-x/invoice2data)** | [![Stars](https://img.shields.io/github/stars/invoice-x/invoice2data?style=social)](https://github.com/invoice-x/invoice2data/stargazers) | PDF invoice extractor with **~215 community templates** (YAML/JSON); multiple OCR backends (tesseract, doctr, paddleocr, gvision); outputs CSV/JSON/XML; Python lib `extract_data()` | MIT | Teams processing PDF invoices (not photos) wanting template-based extraction with OCR fallback |
@@ -61,7 +61,7 @@ The **OCR receipt scanning & expense management market** is estimated at **$8–
 | **[Receipt Sorter](https://github.com/Enard52/receipt-sorter)** | [![Stars](https://img.shields.io/github/stars/Enard52/receipt-sorter?style=social)](https://github.com/Enard52/receipt-sorter/stargazers) | Local-first CLI (MIT) turning receipt folder → ledger CSV with provenance; local Gemma via Ollama (vision + text); validation layer (dates, amounts, currency, categories); duplicate detection; hash-verified toolchain | MIT | Developers wanting auditable local pipeline with provenance & validation discipline |
 | **[sarmakska/receipt-scanner](https://github.com/sarmakska/receipt-scanner)** | [![Stars](https://img.shields.io/github/stars/sarmakska/receipt-scanner?style=social)](https://github.com/sarmakska/receipt-scanner/stargazers) | Next.js starter turning receipt photos → validated JSON using Claude Opus 4.7 vision; extracts vendor, date, line items, subtotal/tax/tip/total, currency, payment method; CSV + OFX export; optional Cloudflare R2 | MIT | Developers building expense/bookkeeping products needing structured JSON baseline |
 
-> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page.  
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.  
 > **Note**: `invoice2data` focuses on *PDF invoices* (not photo receipts); `quadra-core` targets *supermarket till receipts* specifically.
 
 ---
@@ -87,7 +87,7 @@ The **OCR receipt scanning & expense management market** is estimated at **$8–
 
 1. **Fork** the repo.
 2. Add/edit entries in `README.md` (follow existing table format).
-3. Include: name, link, 1–2 sentence description, pricing/free-tier specifics, company size (for SaaS), stars (for OSS), and category (SaaS vs. open-source).
+3. Include: name, link, 1–2 sentence description, pricing/free-tier specifics, company size (for SaaS), GitHub_Stars (for OSS), and category (SaaS vs. open-source).
 4. Submit PR with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
@@ -134,3 +134,12 @@ Your support keeps this list updated and maintained. Thank you! 🙏
   <strong>Made for bookkeepers, expense-tracking teams, and developers evaluating OCR receipt scanning and self-hosted expense infrastructure.</strong><br>
   Let's make receipt scanning choices more open, validation-aware, and honestly scoped. 🚀
 </p>
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-OCR-Receipt-Scanning&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-OCR-Receipt-Scanning_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-OCR-Receipt-Scanning_growth.svg">
+  </picture>
+</a>
